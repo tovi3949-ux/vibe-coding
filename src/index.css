@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer components {
+  /* עיצוב הכרטיסים העליונים */
+  .stat-card {
+    @apply bg-white rounded-[1.5rem] p-6 border shadow-sm transition-all duration-300;
+  }
+
+  /* הפאנל המרכזי - לפי הצבעים בתמונה */
+  .main-panel {
+    @apply bg-[#FFFDF5] rounded-[2.5rem] p-10 border border-orange-100 shadow-sm text-center;
+  }
+
+  /* כפתור הגרלה כתום */
+  .btn-orange {
+    @apply bg-[#EA8B00] hover:bg-[#D17A00] text-white font-bold py-4 px-12 rounded-2xl 
+           flex items-center gap-2 shadow-lg shadow-orange-100 transition-all;
+  }
+
+  /* תיבת ה-Empty State (הקווים המקווקווים בתחתית) */
+  .empty-box {
+    @apply flex flex-col items-center justify-center p-16 border-2 border-dashed 
+           border-gray-200 rounded-[2rem] bg-gray-50/30;
+  }
+}
+
+
+/* שאר הגדרות העיצוב שלך יכולות להישאר כאן */
+body {
+  @apply bg-[#FFFCF8] text-right;
+  direction: rtl;
+}
